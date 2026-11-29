@@ -1,0 +1,471 @@
+/*
+ * Shared styling for the published privacy policies.
+ *
+ * The tokens mirror the KickerZone app's modern broadcast design guide
+ * (docs/design-system.md in the kickerapp repository): a light-grey page,
+ * crisp white cards, slate hero surfaces with gloss, pitch-green links, and
+ * the 8 / 16 / 24 spacing rhythm with 14 / 20 / 24 radii.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  --page: #f4f6f8;
+  --card: #ffffff;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --pitch: #007f3b;
+  --pitch-bright: #00d26a;
+  --on-pitch: #ffffff;
+  --slate: #0f172a;
+  --on-slate: #ffffff;
+  --on-slate-muted: #cbd5e1;
+  --border: #e2e8f0;
+  --control-border: #5b6b80;
+  --pill-bg: #ffffff;
+  --pill-ink: #0f172a;
+  --shadow-card:
+    0 1.5px 4px rgba(15, 23, 42, 0.1),
+    0 1px 2px rgba(15, 23, 42, 0.06);
+
+  --font:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --space-half: 4px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+
+  --radius-control: 14px;
+  --radius-card: 20px;
+  --radius-hero: 24px;
+  --radius-pill: 999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0b1220;
+    --card: #16223a;
+    --ink: #e8eef6;
+    --ink-muted: #9aa9bd;
+    --pitch: #4ade80;
+    --pitch-bright: #4ade80;
+    --on-pitch: #0b1220;
+    --slate: #16223a;
+    --on-slate: #e8eef6;
+    --on-slate-muted: #9aa9bd;
+    --border: #324058;
+    --control-border: #9aa9bd;
+    --pill-bg: #0b1220;
+    --pill-ink: #e8eef6;
+    --shadow-card:
+      0 1.5px 4px rgba(0, 0, 0, 0.35),
+      0 1px 2px rgba(0, 0, 0, 0.25);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--pitch);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  border-radius: var(--space-half);
+  outline: 3px solid var(--pitch);
+  outline-offset: 2px;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+p,
+h1,
+h2 {
+  overflow-wrap: break-word;
+}
+
+.wrap {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: var(--space-3) var(--space-2);
+  width: 100%;
+}
+
+.skip-link {
+  background: var(--card);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius-control);
+  color: var(--ink);
+  left: var(--space-2);
+  padding: var(--space-1) var(--space-2);
+  position: absolute;
+  top: -100px;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: var(--space-2);
+}
+
+/* Slate hero: the app's broadcast lower-third, with gloss and a bright rule. */
+.hero {
+  background: var(--slate);
+  border-radius: var(--radius-hero);
+  box-shadow: var(--shadow-card);
+  color: var(--on-slate);
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(20px, 5vw, 32px);
+  position: relative;
+}
+
+.hero::before {
+  background:
+    linear-gradient(
+      115deg,
+      rgba(255, 255, 255, 0.05) 0%,
+      rgba(255, 255, 255, 0) 45%,
+      rgba(15, 23, 42, 0.18) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.16) 0,
+      rgba(255, 255, 255, 0) 14%
+    );
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+}
+
+.hero::after {
+  background: var(--pitch-bright);
+  bottom: 0;
+  content: "";
+  height: 2px;
+  left: 0;
+  position: absolute;
+  right: 0;
+}
+
+.hero-top {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.brand-mark {
+  border-radius: var(--radius-control);
+  flex: none;
+  height: 48px;
+  width: 48px;
+}
+
+.brand-name {
+  color: var(--on-slate);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+}
+
+.eyebrow {
+  color: var(--pitch-bright);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  margin: var(--space-3) 0 0;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  color: var(--on-slate);
+  font-size: clamp(20px, 5.5vw + 2px, 24px);
+  font-weight: 700;
+  hyphens: auto;
+  letter-spacing: -0.2px;
+  line-height: 1.2;
+  margin: var(--space-1) 0 0;
+  text-wrap: balance;
+}
+
+.hero-lead {
+  color: var(--on-slate-muted);
+  margin: var(--space-2) 0 0;
+  max-width: 62ch;
+}
+
+.hero-meta {
+  align-items: center;
+  color: var(--on-slate-muted);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 14px;
+  gap: var(--space-1) var(--space-2);
+  margin: var(--space-2) 0 0;
+}
+
+.meta-pill {
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--radius-pill);
+  color: var(--on-slate);
+  display: inline-flex;
+  min-height: 32px;
+  padding: 0 12px;
+}
+
+/* Pill links carry the app's 48 px target and pill radius. */
+.pill-link {
+  align-items: center;
+  background: var(--pill-bg);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius-pill);
+  color: var(--pill-ink);
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 600;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 var(--space-2);
+  text-decoration: none;
+}
+
+.pill-link:hover {
+  border-color: var(--pitch);
+  color: var(--pitch);
+  text-decoration: none;
+}
+
+.pill-link[aria-current="page"] {
+  background: var(--pitch);
+  border-color: var(--pitch);
+  color: var(--on-pitch);
+}
+
+.lang-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+/* White policy card: one soft shadow, 20 px radius, no borders. */
+.policy {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+}
+
+.policy-section + .policy-section {
+  border-top: 1px solid var(--border);
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+}
+
+.policy h2 {
+  align-items: baseline;
+  color: var(--ink);
+  display: flex;
+  font-size: 20px;
+  font-weight: 700;
+  gap: var(--space-1);
+  hyphens: auto;
+  letter-spacing: -0.1px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.section-number {
+  color: var(--pitch);
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.policy p {
+  margin: var(--space-1) 0 0;
+}
+
+.policy code {
+  background: var(--page);
+  border: 1px solid var(--border);
+  border-radius: var(--space-half);
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  padding: 1px 5px;
+}
+
+/* Directory card on the repository landing page. */
+.app-list {
+  display: grid;
+  gap: var(--space-2);
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+}
+
+.app-card {
+  align-items: center;
+  background: var(--card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+  padding: var(--space-3);
+}
+
+.app-card h2 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+  margin: 0;
+}
+
+.app-card p {
+  color: var(--ink-muted);
+  margin: var(--space-half) 0 0;
+}
+
+.app-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.page-footer {
+  align-items: center;
+  color: var(--ink-muted);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 14px;
+  gap: var(--space-1) var(--space-2);
+  justify-content: space-between;
+  margin-top: var(--space-2);
+  padding: 0 var(--space-half);
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+.footer-links {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.footer-links a {
+  align-items: center;
+  display: inline-flex;
+  font-weight: 600;
+  min-height: 48px;
+  padding: 0 var(--space-1);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 479px) {
+  .policy {
+    padding: var(--space-2);
+  }
+
+  .app-card {
+    padding: var(--space-2);
+  }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --page: #ffffff;
+    --card: #ffffff;
+    --ink: #000000;
+    --ink-muted: #333333;
+    --pitch: #005f2c;
+    --border: #cccccc;
+    --control-border: #666666;
+    --shadow-card: none;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  .hero {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    color: var(--ink);
+    padding: var(--space-3);
+  }
+
+  .hero::before,
+  .hero::after,
+  .brand-mark,
+  .lang-switch,
+  .skip-link {
+    display: none;
+  }
+
+  .hero h1,
+  .brand-name,
+  .hero-lead,
+  .hero-meta,
+  .meta-pill {
+    color: var(--ink);
+  }
+
+  .policy,
+  .app-card {
+    border: 1px solid var(--border);
+    box-shadow: none;
+  }
+
+  a {
+    color: var(--ink);
+  }
+}
