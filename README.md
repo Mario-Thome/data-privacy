@@ -1,7 +1,7 @@
 # Data privacy
 
-Public privacy policies for our apps. Each app lives in its own directory and
-is published with GitHub Pages.
+Public privacy policies for our apps. Each app lives in its own self-contained
+directory and is published with GitHub Pages.
 
 | App | German | English |
 | --- | --- | --- |
@@ -12,22 +12,27 @@ Published pages:
 - <https://mario-thome.github.io/data-privacy/kickerzone/> (German)
 - <https://mario-thome.github.io/data-privacy/kickerzone/en/> (English)
 
-The KickerZone app opens the page that matches its UI language. The pages use
+The KickerZone app opens the page that matches its UI language. Its pages,
+stylesheet and brand mark all live under `kickerzone/`, so policies for other
+apps can be added without sharing or mixing app-specific files. The page uses
 the app's design tokens (light-grey page, white cards, slate hero with gloss,
-pitch-green links) and follow the system light/dark preference; see
-`assets/policy.css`.
+pitch-green links) and follows the system light/dark preference; see
+`kickerzone/assets/policy.css`.
 
 ## Publishing
 
 `.github/workflows/pages.yml` deploys `main` to GitHub Pages. The repository
-must have Pages configured once with **Source: GitHub Actions**. Every push to
-`main` that changes HTML, CSS or SVG redeploys the site; `workflow_dispatch`
-allows a manual run.
+must have Pages configured once with **Source: GitHub Actions**. Until it is
+enabled, the deploy job stops at `actions/configure-pages@v5`; after enabling
+it, re-run the workflow or push a change. Every push to `main` that changes
+HTML, CSS or SVG redeploys the site; `workflow_dispatch` allows a manual run.
 
 ## Adding an app
 
 1. Create a directory named after the app.
-2. Add `index.html` (German) and `en/index.html` (English), linking the shared
-   `assets/policy.css`.
-3. Add the app to the table above and to the root `index.html`.
+2. Keep everything that app needs inside it: `index.html` (German),
+   `en/index.html` (English), and its own `assets/` directory (stylesheet,
+   mark, images). Copy `kickerzone/assets/policy.css` as a starting point or
+   adapt the app's own design tokens.
+3. Add the app to the table above.
 4. Open a pull request; the deploy runs from `main` after merge.

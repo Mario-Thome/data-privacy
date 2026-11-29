@@ -1,10 +1,11 @@
 /*
- * Shared styling for the published privacy policies.
+ * Styling for the KickerZone privacy policy pages.
  *
  * The tokens mirror the KickerZone app's modern broadcast design guide
  * (docs/design-system.md in the kickerapp repository): a light-grey page,
  * crisp white cards, slate hero surfaces with gloss, pitch-green links, and
- * the 8 / 16 / 24 spacing rhythm with 14 / 20 / 24 radii.
+ * the 8 / 16 / 24 spacing rhythm with 14 / 20 / 24 radii. This file and the
+ * brand mark live inside the app's directory so other apps never share them.
  */
 
 :root {
