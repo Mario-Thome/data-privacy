@@ -1,5 +1,5 @@
 /*
- * Styling for the KickerZone privacy policy pages.
+ * Styling for the KickerZone privacy policy and user manual pages.
  *
  * The tokens mirror the KickerZone app's modern broadcast design guide
  * (docs/design-system.md in the kickerapp repository): a light-grey page,
@@ -468,5 +468,87 @@ h2 {
 
   a {
     color: var(--ink);
+  }
+}
+
+/* Compact manual: table of contents, step lists and short notes.
+ *
+ * The manual shares the policy card and section rhythm so both pages read as
+ * one product. These helpers only add the manual's contents, never a second
+ * visual language. */
+.manual-toc {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+}
+
+.manual-toc h2 {
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+  margin: 0;
+}
+
+.manual-toc ol {
+  columns: 2;
+  column-gap: var(--space-3);
+  margin: var(--space-1) 0 0;
+  padding-left: 1.4em;
+}
+
+.manual-toc li {
+  break-inside: avoid;
+  margin: 0 0 var(--space-half);
+}
+
+.manual-toc a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.manual-toc a:hover {
+  text-decoration: underline;
+}
+
+.policy ul,
+.manual-steps {
+  margin: var(--space-1) 0 0;
+  padding-left: 1.4em;
+}
+
+.policy li + li,
+.manual-steps li + li {
+  margin-top: var(--space-half);
+}
+
+.policy h3 {
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+  margin: var(--space-2) 0 0;
+}
+
+.manual-note {
+  background: var(--page);
+  border-left: 3px solid var(--pitch);
+  border-radius: var(--space-half);
+  margin: var(--space-2) 0 0;
+  padding: var(--space-1) var(--space-2);
+}
+
+.manual-note p {
+  margin: 0;
+}
+
+@media (max-width: 479px) {
+  .manual-toc {
+    padding: var(--space-2);
+  }
+
+  .manual-toc ol {
+    columns: 1;
   }
 }
