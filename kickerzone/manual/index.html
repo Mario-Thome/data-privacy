@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#0f172a" />
     <meta
       name="description"
-      content="Kompakte Bedienungsanleitung für KickerZone: Spieler, Turnier, Ergebnisse, Tabelle, Statistiken, Teilen und Einstellungen."
+      content="Kompakte Bedienungsanleitung für KickerZone: Spieler, Turnierformate, Tische, Ergebnisse, Tabelle, Statistiken, Teilen und Einstellungen."
     />
     <title>Bedienungsanleitung – KickerZone</title>
     <link rel="canonical" href="https://mario-thome.github.io/data-privacy/kickerzone/manual/" />
@@ -47,8 +47,8 @@
           einträgst, Statistiken liest und deine Daten sicherst.
         </p>
         <p class="hero-meta">
-          <span class="meta-pill">Stand: 09.12.2026</span>
-          <span class="meta-pill">Für KickerZone 5.0</span>
+          <span class="meta-pill">Stand: 23.12.2026</span>
+          <span class="meta-pill">Für KickerZone 5.3</span>
         </p>
       </header>
 
@@ -73,8 +73,9 @@
           <section class="policy-section" aria-labelledby="schnellstart">
             <h2 id="schnellstart"><span class="section-number" aria-hidden="true">1</span>Schnellstart</h2>
             <ol class="manual-steps">
-              <li>Öffne die <strong>Spielerverwaltung</strong> und lege mindestens vier aktive Spieler an.</li>
+              <li>Öffne die <strong>Spielerverwaltung</strong> und lege aktive Spieler an: mindestens zwei für Einzel, mindestens vier für Doppel.</li>
               <li>Tippe auf <strong>Neues Turnier</strong>, prüfe, wer mitspielt, und gib Turniername und optional das Stadion ein.</li>
+              <li>Wähle Spielmodus (Doppel oder Einzel), Turnierformat (Jeder gegen jeden, K.-o.-System, Gruppen + K.-o. oder Doppel-K.-o.) und die Zahl der Tische.</li>
               <li>Im Schritt <strong>Prüfen</strong> siehst du Spielerzahl, erwartete Spiele und Freilose. Mit <strong>Turnier und Spielplan anlegen</strong> entsteht der Abend.</li>
               <li>Trage unter <strong>Begegnungen</strong> die Ergebnisse ein. <strong>Speichern und weiter</strong> springt direkt zum nächsten offenen Spiel.</li>
               <li>Verfolge den Stand unter <strong>Tabelle</strong>. Über das Teilen-Symbol sicherst oder verschickst du den Abend als Bild und <code>.kapp</code>-Datei.</li>
@@ -91,7 +92,7 @@
             </p>
             <ul>
               <li>Ein Name hat 1 bis 32 Zeichen. Emoji und überflüssige Leerzeichen am Rand werden entfernt, damit derselbe Spieler in allen Tabellen in einer Zeile steht.</li>
-              <li>Nur aktive Spieler kommen in ein neues Turnier. Für einen Abend brauchst du mindestens vier.</li>
+              <li>Nur aktive Spieler kommen in ein neues Turnier. Ein Einzelabend braucht mindestens zwei Spieler, ein Doppelabend mindestens vier.</li>
               <li>Inaktive Spieler bleiben in der Liste und in vergangenen Turnieren erhalten. Ein gelöschter Spieler verschwindet aus der Liste; vergangene Turniere behalten ihre Spielstände.</li>
               <li>Das <strong>Handicap</strong> liegt zwischen 0 und 99. Unter <strong>Handicap pro</strong> wählst du, ob es einmal pro Runde oder einmal pro Turnier von den Punkten abgezogen wird.</li>
             </ul>
@@ -107,31 +108,48 @@
             <ol class="manual-steps">
               <li>Auf der Startseite <strong>Neues Turnier</strong> wählen. Unter <strong>Spielerverwaltung</strong> kannst du die Auswahl für diesen Abend noch anpassen; <strong>weiter</strong> bleibt unten sichtbar.</li>
               <li>Einen Turniernamen mit 3 bis 150 Zeichen eingeben. Das <strong>Stadion</strong> ist optional: Du kannst einen früheren Ort aus der Vorschlagsliste wählen oder einen neuen eingeben.</li>
+              <li>Unter <strong>Spielmodus</strong> wählst du <strong>Doppel (2 gegen 2)</strong> oder <strong>Einzel (1 gegen 1)</strong>. Unter <strong>Turnierformat</strong> wählst du, wie die Teilnehmer aufeinandertreffen.</li>
+              <li>Die <strong>Tischanzahl</strong> stellst du zwischen 1 und 99 ein. Neue Runden vergeben die Tischnummern automatisch der Reihe nach und beginnen bei Tisch 1.</li>
               <li>Die Vorschau <strong>Prüfen</strong> nennt aktive Spieler, erwartete Spiele und Freilose. Erst <strong>Turnier und Spielplan anlegen</strong> speichert den Abend.</li>
             </ol>
+            <h3>Turnierformate</h3>
+            <ul>
+              <li><strong>Jeder gegen jeden</strong> (Round Robin): Jede Runde bringt neue Paarungen; im Doppel wechseln die Partner, bei ungerader Spielerzahl hat pro Runde eine Person bzw. ein Team Freilos. Weitere Durchgänge legst du unter <strong>Begegnungen</strong> mit <strong>weitere Runde</strong> an.</li>
+              <li><strong>K.-o.-System</strong>: Einfache Ausscheidung. Bei ungerader Teilnehmerzahl kommt eine Seite per Freilos weiter; nach jeder beendeten Runde wird die nächste Runde mit den Siegern angelegt. Das Finale beendet das Turnier.</li>
+              <li><strong>Gruppen + K.-o.</strong>: Zuerst spielen Gruppen ein Round Robin, danach ziehen die besten zwei jeder Gruppe in das K.-o. ein. Die K.-o.-Runde lässt sich erst anlegen, wenn alle Gruppenspiele beendet sind.</li>
+              <li><strong>Doppel-K.-o.</strong>: Wer einmal verliert, rutscht in die Verliererrunde und bekommt dort eine zweite Chance. Erst nach der zweiten Niederlage ist Schluss; im Finale kann nötigenfalls ein Entscheidungsspiel folgen.</li>
+            </ul>
             <p>
-              Der Spielplan wird als Mixed-Double-Round-Robin erzeugt: Jede Runde
-              bringt neue Paarungen, und bei ungerader Spielerzahl hat pro Runde
-              ein Spieler Freilos. Reicht der Abend noch nicht, legst du unter
-              <strong>Begegnungen</strong> mit <strong>weitere Runde</strong>
-              einen weiteren Durchgang an.
+              Im Doppel bleiben die Teams in K.-o.-, Gruppen- und
+              Doppel-K.-o.-Formaten fest zusammen. Spielmodus und Turnierformat
+              sind festgelegt, sobald das Turnier Spiele hat; das Format wird
+              gespeichert und wandert mit der <code>.kapp</code>-Datei.
             </p>
           </section>
 
           <section class="policy-section" aria-labelledby="spielabend">
             <h2 id="spielabend"><span class="section-number" aria-hidden="true">4</span>Spielabend</h2>
             <p>
-              Ein Turnier öffnet sich mit drei Tabs: <strong>Begegnungen</strong>,
-              <strong>Tabelle</strong> und <strong>Details</strong>. Die
-              Startseite zeigt den laufenden Abend als Karte mit Fortschritt und
-              dem Knopf zum Fortsetzen.
+              Ein Turnier öffnet sich mit vier Tabs: <strong>Begegnungen</strong>,
+              <strong>Tabelle</strong>, <strong>Details</strong> und
+              <strong>Tischplan</strong>. Die Startseite zeigt den laufenden
+              Abend als Karte mit Fortschritt und dem Knopf zum Fortsetzen.
             </p>
             <h3>Ergebnisse eintragen</h3>
             <ul>
               <li>Filtere die Liste nach <strong>Nächstes offenes Spiel</strong>, <strong>Alle</strong>, <strong>Offen</strong> oder <strong>Fertig</strong>.</li>
               <li>Tippe eine Begegnung an und stelle das Ergebnis mit den Plus- und Minus-Schaltflächen ein oder tippe die Zahl direkt. Erlaubt sind 0 bis 99 Tore je Team.</li>
+              <li>Im Spieleditor ordnest du die Begegnung einem der konfigurierten Tische zu oder wählst <strong>Kein Tisch</strong>.</li>
               <li><strong>Speichern</strong> bleibt auf der Begegnung, <strong>Speichern und weiter</strong> öffnet gleich das nächste offene Spiel. <strong>Reset</strong> löscht das Ergebnis dieser Begegnung.</li>
             </ul>
+            <h3>Tische und Tischplan</h3>
+            <p>
+              Der <strong>Tischplan</strong> zeigt die gewählte Runde über die
+              Rundenauswahl: pro Tisch die kommenden und beendeten Spiele,
+              freie Tische mit Pause sowie Begegnungen ohne Tischnummer. Bei
+              mindestens zwei Tischen laufen ab acht Spielern zwei Partien
+              parallel auf Tisch 1 und 2.
+            </p>
             <h3>Spiel-Timer</h3>
             <p>
               Ist der Timer in den Einstellungen eingeschaltet, liegt über der
@@ -183,6 +201,15 @@
               zusammengefasst; die neueste Schreibweise steht in der Überschrift.
               Spielernamen werden ebenso normalisiert, damit ein Emoji oder ein
               Leerzeichen keine zweite Zeile erzeugt.
+            </p>
+            <h3>Spielerprofil und direkter Vergleich</h3>
+            <p>
+              Tippe in der Spielerliste oder in einer Rangliste auf einen Namen,
+              um das Spielerprofil zu öffnen: Turniere, Siege, Unentschieden,
+              Niederlagen, Tore, Podestplätze, Formkurve, Handicap-Verlauf,
+              bestes Stadion und alle gespielten Abende. Aus dem Profil oder der
+              Statistikauswahl erreichst du den <strong>direkten Vergleich</strong>
+              zweier Spieler gegeneinander und im selben Team.
             </p>
           </section>
 
@@ -248,9 +275,10 @@
           <section class="policy-section" aria-labelledby="gut-zu-wissen">
             <h2 id="gut-zu-wissen"><span class="section-number" aria-hidden="true">10</span>Gut zu wissen</h2>
             <ul>
-              <li>Mindestens vier aktive Spieler sind nötig; bei ungerader Zahl bekommt pro Runde eine Person ein Freilos.</li>
+              <li>Ein Einzelabend braucht mindestens zwei aktive Spieler, ein Doppelabend mindestens vier; bei ungerader Zahl gibt es Freilose.</li>
+              <li>Verfügbare Formate sind Jeder gegen jeden, K.-o.-System, Gruppen + K.-o. und Doppel-K.-o.; Swiss System gibt es bewusst nicht.</li>
               <li>Handicap-Punkte werden pro Runde oder einmal pro Turnier abgezogen und nie negativ.</li>
-              <li>Importierte Turniere und ihre Spieler sind schreibgeschützt; dieselbe Datei wird beim zweiten Import als Duplikat erkannt.</li>
+              <li>Importierte Turniere und ihre Spieler sind schreibgeschützt; dieselbe Datei wird beim zweiten Import als Duplikat erkannt. Ein unbekanntes Turnierformat wird beim Import abgelehnt.</li>
               <li>Die App spricht Deutsch und Englisch; die Bedienungsanleitung und die Datenschutzerklärung folgen der Sprache des Geräts.</li>
               <li>Nach einer Aktualisierung zeigt die App die Neuerungen seit deiner letzten Version. Die Karte auf der Startseite holt sie jederzeit zurück.</li>
             </ul>

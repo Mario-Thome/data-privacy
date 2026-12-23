@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#0f172a" />
     <meta
       name="description"
-      content="Compact KickerZone user manual: players, tournaments, results, standings, statistics, sharing and settings."
+      content="Compact KickerZone user manual: players, tournament formats, tables, results, standings, statistics, sharing and settings."
     />
     <title>User manual – KickerZone</title>
     <link rel="canonical" href="https://mario-thome.github.io/data-privacy/kickerzone/manual/en/" />
@@ -47,8 +47,8 @@
           the statistics and keep your data safe.
         </p>
         <p class="hero-meta">
-          <span class="meta-pill">Updated: 09 Dec 2026</span>
-          <span class="meta-pill">For KickerZone 5.0</span>
+          <span class="meta-pill">Updated: 23 Dec 2026</span>
+          <span class="meta-pill">For KickerZone 5.3</span>
         </p>
       </header>
 
@@ -73,8 +73,9 @@
           <section class="policy-section" aria-labelledby="quick-start">
             <h2 id="quick-start"><span class="section-number" aria-hidden="true">1</span>Quick start</h2>
             <ol class="manual-steps">
-              <li>Open <strong>Players</strong> and add at least four active players.</li>
+              <li>Open <strong>Players</strong> and add active players: at least two for singles, at least four for doubles.</li>
               <li>Tap <strong>New tournament</strong>, check who is playing, and enter a tournament name and optionally a stadium.</li>
+              <li>Choose the match mode (doubles or singles), the tournament format (round robin, knockout, groups + knockout, or double elimination) and the number of tables.</li>
               <li>The <strong>Review</strong> step shows the player count, expected matches and byes. <strong>Create tournament and schedule</strong> stores the night.</li>
               <li>Enter results under <strong>Matches</strong>. <strong>Save and next</strong> jumps straight to the next open match.</li>
               <li>Follow the night under <strong>Standings</strong>. The share action sends the table as an image together with the <code>.kapp</code> file.</li>
@@ -90,7 +91,7 @@
             </p>
             <ul>
               <li>A name has 1 to 32 characters. Emoji and surrounding whitespace are removed so the same player stays in one row across every table.</li>
-              <li>Only active players enter a new tournament. A night needs at least four of them.</li>
+              <li>Only active players enter a new tournament. A singles night needs at least two players, a doubles night at least four.</li>
               <li>Inactive players stay in the list and in past tournaments. Deleting a player removes them from the roster; past tournaments keep their scores.</li>
               <li><strong>Handicap</strong> ranges from 0 to 99. Under <strong>Handicap per</strong> choose whether it is subtracted once per round or once per tournament.</li>
             </ul>
@@ -106,30 +107,48 @@
             <ol class="manual-steps">
               <li>Choose <strong>New tournament</strong> on the home screen. Under <strong>Players</strong> you can still adjust who plays tonight; <strong>Next</strong> stays pinned below the list.</li>
               <li>Enter a tournament name of 3 to 150 characters. The <strong>stadium</strong> is optional: pick an earlier venue from the suggestions or type a new one.</li>
+              <li>Under <strong>Match mode</strong> choose <strong>Doubles (2 vs 2)</strong> or <strong>Singles (1 vs 1)</strong>. Under <strong>Tournament format</strong> choose how participants meet.</li>
+              <li>Set the <strong>number of tables</strong> between 1 and 99. New rounds assign table numbers automatically in order starting at table 1.</li>
               <li>The <strong>Review</strong> step names the active players, expected matches and byes. Only <strong>Create tournament and schedule</strong> saves the night.</li>
             </ol>
+            <h3>Tournament formats</h3>
+            <ul>
+              <li><strong>Round robin</strong>: every round brings new pairings; in doubles partners rotate, and with an odd player count one player or team has a bye each round. Add further passes with <strong>new round</strong> under <strong>Matches</strong>.</li>
+              <li><strong>Knockout</strong>: single elimination. With an odd participant count one side advances by bye; after each finished round the next round is created from the winners. The final ends the tournament.</li>
+              <li><strong>Groups + knockout</strong>: groups first play a round robin, then the best two of each group advance to the knockout. The knockout round can only be created once all group matches are finished.</li>
+              <li><strong>Double elimination</strong>: a first loss drops a side into the losers round for a second chance. A side is out only after a second loss, and the final can be followed by a deciding reset match.</li>
+            </ul>
             <p>
-              The schedule is generated as a mixed-doubles round robin: every
-              round brings new pairings, and with an odd player count one player
-              has a bye each round. If the night is not over yet, add another
-              pass with <strong>new round</strong> under <strong>Matches</strong>.
+              In doubles, teams stay together in knockout, groups + knockout and
+              double-elimination formats. Match mode and tournament format are
+              fixed once the tournament has matches; the format is stored and
+              travels in the <code>.kapp</code> file.
             </p>
           </section>
 
           <section class="policy-section" aria-labelledby="match-night">
             <h2 id="match-night"><span class="section-number" aria-hidden="true">4</span>Match night</h2>
             <p>
-              A tournament opens with three tabs: <strong>Matches</strong>,
-              <strong>Standings</strong> and <strong>Details</strong>. The home
-              screen shows the current night as a card with its progress and a
-              continue action.
+              A tournament opens with four tabs: <strong>Matches</strong>,
+              <strong>Standings</strong>, <strong>Details</strong> and
+              <strong>Table plan</strong>. The home screen shows the current
+              night as a card with its progress and a continue action.
             </p>
             <h3>Entering results</h3>
             <ul>
               <li>Filter the list by <strong>Next open match</strong>, <strong>All</strong>, <strong>Open</strong> or <strong>Done</strong>.</li>
               <li>Tap a match and set the score with the plus and minus buttons or type the number directly. Each team may have 0 to 99 goals.</li>
+              <li>In the match editor, assign the match to one of the configured tables or choose <strong>No table</strong>.</li>
               <li><strong>Save</strong> stays on the match, <strong>Save and next</strong> opens the next open match, and <strong>Reset</strong> clears this match's result.</li>
             </ul>
+            <h3>Tables and table plan</h3>
+            <p>
+              The <strong>Table plan</strong> shows the selected round via the
+              round selector: upcoming and finished matches per table, free
+              tables on a break, and matches without a table number. With at
+              least two tables, two matches run in parallel on tables 1 and 2
+              from eight players on.
+            </p>
             <h3>Match timer</h3>
             <p>
               When the timer is enabled in Settings, a clock sits above the match
@@ -177,6 +196,15 @@
               Stadium names are grouped case-insensitively; the newest spelling
               heads the table. Player names are normalised the same way, so an
               emoji or a stray space does not create a second row.
+            </p>
+            <h3>Player profile and head-to-head</h3>
+            <p>
+              Tap a name in the players list or in any ranked table to open the
+              player profile: tournaments, wins, draws, losses, goals, podium
+              finishes, form curve, handicap history, best stadium and every
+              night played. From the profile or the statistics selection you can
+              open the <strong>head-to-head</strong> comparison of two players
+              against each other and on the same team.
             </p>
           </section>
 
@@ -236,9 +264,10 @@
           <section class="policy-section" aria-labelledby="good-to-know">
             <h2 id="good-to-know"><span class="section-number" aria-hidden="true">10</span>Good to know</h2>
             <ul>
-              <li>At least four active players are required; with an odd count, one person has a bye each round.</li>
+              <li>A singles night needs at least two active players, a doubles night at least four; odd counts produce byes.</li>
+              <li>Available formats are round robin, knockout, groups + knockout and double elimination; Swiss is deliberately not offered.</li>
               <li>Handicap points are subtracted per round or once per tournament and never go negative.</li>
-              <li>Imported tournaments and their players are read-only; importing the same file twice reports a duplicate.</li>
+              <li>Imported tournaments and their players are read-only; importing the same file twice reports a duplicate. An unknown tournament format is rejected on import.</li>
               <li>The app speaks German and English; the manual and the privacy policy follow the device language.</li>
               <li>After an update, the app presents the changes since your last version. The home-screen card brings them back at any time.</li>
             </ul>
