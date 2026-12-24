@@ -6,6 +6,7 @@ directory and is published with GitHub Pages.
 | App | German | English |
 | --- | --- | --- |
 | KickerZone | [kickerzone/](kickerzone/) | [kickerzone/en/](kickerzone/en/) |
+| Resteküche | [restekueche/](restekueche/) | [restekueche/en/](restekueche/en/) |
 
 Published pages:
 
@@ -14,6 +15,8 @@ Published pages:
 - User manual: <https://mario-thome.github.io/data-privacy/kickerzone/manual/>
   (German) and
   <https://mario-thome.github.io/data-privacy/kickerzone/manual/en/> (English)
+- Resteküche privacy policy: <https://mario-thome.github.io/data-privacy/restekueche/>
+  (German) and <https://mario-thome.github.io/data-privacy/restekueche/en/> (English)
 
 The KickerZone app opens the page that matches its UI language. Its pages,
 stylesheet and brand mark all live under `kickerzone/`, so policies for other
@@ -22,6 +25,12 @@ lives under `kickerzone/manual/` and reuses the same stylesheet. The page uses
 the app's design tokens (light-grey page, white cards, slate hero with gloss,
 pitch-green links) and follows the system light/dark preference; see
 `kickerzone/assets/policy.css`.
+
+Resteküche follows the same structure under `restekueche/`, with its own
+stylesheet and app icon mark. It uses the Resteküche app's design tokens (warm
+off-white page, white cards with soft borders, deep green hero with gloss and
+an orange accent rule, brand-green links) and also follows the system
+light/dark preference; see `restekueche/assets/policy.css`.
 
 ## Publishing
 

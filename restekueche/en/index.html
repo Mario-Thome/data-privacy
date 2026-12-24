@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1b5e3a" />
+    <meta
+      name="description"
+      content="Privacy policy for the Resteküche app: local storage, data transfer to DeepInfra (USA), permissions and contact."
+    />
+    <title>Privacy policy – Resteküche</title>
+    <link rel="canonical" href="https://mario-thome.github.io/data-privacy/restekueche/en/" />
+    <link rel="alternate" hreflang="de" href="https://mario-thome.github.io/data-privacy/restekueche/" />
+    <link rel="alternate" hreflang="en" href="https://mario-thome.github.io/data-privacy/restekueche/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://mario-thome.github.io/data-privacy/restekueche/" />
+    <link rel="icon" href="../assets/restekueche_mark.png" type="image/png" />
+    <link rel="stylesheet" href="../assets/policy.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#policy">Skip to content</a>
+
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero-top">
+          <div class="brand">
+            <img
+              class="brand-mark"
+              src="../assets/restekueche_mark.png"
+              width="48"
+              height="48"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="brand-name">Resteküche</span>
+          </div>
+          <nav class="lang-switch" aria-label="Language">
+            <a class="pill-link" href="../" hreflang="de" lang="de">Deutsch</a>
+            <a class="pill-link" href="./" hreflang="en" lang="en" aria-current="page">English</a>
+          </nav>
+        </div>
+
+        <p class="eyebrow">Privacy</p>
+        <h1 id="policy-title">Privacy policy for the Resteküche app</h1>
+        <p class="hero-lead">
+          Resteküche is an Android app that uses AI to turn a photo of your
+          fridge or ingredients into a Thermomix recipe and guides you through
+          cooking it. This policy explains which data is stored on your device
+          and which data leaves the app.
+        </p>
+        <p class="hero-meta"><span class="meta-pill">Last updated: 2026-12-24</span></p>
+      </header>
+
+      <main id="policy">
+        <article class="policy" aria-labelledby="policy-title">
+          <section class="policy-section" aria-labelledby="section-1">
+            <h2 id="section-1"><span class="section-number" aria-hidden="true">1</span>Data stored locally</h2>
+            <p>
+              The DeepInfra API key is stored encrypted on your device using the
+              operating system's secure storage
+              (<code>flutter_secure_storage</code>). The selected vision and
+              text models, the recipe history with favorites, recognized
+              ingredients and recipe data, and the compressed thumbnail (max.
+              1024 px edge length, JPEG) are stored exclusively on your device:
+              recipe data in the app's preferences
+              (<code>SharedPreferences</code>) and the thumbnail in the
+              app-specific documents directory. There are no user accounts and
+              we do not transmit data to our own servers. In a web build, the
+              same data is stored in the browser's local storage; the thumbnail
+              is stored there as a data URI.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-2">
+            <h2 id="section-2"><span class="section-number" aria-hidden="true">2</span>Data sent to DeepInfra (USA)</h2>
+            <p>
+              When you create a recipe in the app, the selected photo is first
+              compressed on the device (EXIF orientation corrected, max. 1024
+              px edge length, JPEG quality 80) and then sent as a
+              Base64-encoded image together with an optional extra request to
+              the selected vision model of the DeepInfra API
+              (<code>https://api.deepinfra.com/v1/openai</code>). According to
+              the app, DeepInfra's servers are located in the USA. The
+              recognized ingredients are extracted from the response and sent
+              together with the number of servings and the optional extra
+              request to the selected text model at DeepInfra to create the
+              recipe. Your DeepInfra API key is sent to DeepInfra as an
+              authentication header; the “Test key” function also sends a
+              request to DeepInfra. No other servers or third parties are
+              contacted. The photo is only sent when you actively start recipe
+              generation. Processing at DeepInfra is governed by DeepInfra's
+              terms and privacy notices; we do not receive a copy of your
+              photos or recipes.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-3">
+            <h2 id="section-3"><span class="section-number" aria-hidden="true">3</span>No telemetry, advertising or analytics</h2>
+            <p>
+              The app contains no advertising, analytics or crash-reporting SDKs
+              and does not send usage data to us or to third parties. The only
+              network connections are the requests to the DeepInfra API that you
+              trigger yourself.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-4">
+            <h2 id="section-4"><span class="section-number" aria-hidden="true">4</span>Permissions</h2>
+            <p>
+              The Android app requests camera permission to take a photo. For
+              choosing from the gallery it uses the system photo picker; it does
+              not request general access to photos, media or device storage. An
+              internet connection is required to create a recipe. The app does
+              not access the microphone, location, contacts or calendar.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-5">
+            <h2 id="section-5"><span class="section-number" aria-hidden="true">5</span>Storage, backup and deletion</h2>
+            <p>
+              The app uses the device's application-specific storage and does
+              not create a cloud copy itself. Whether Android backs up device
+              data through system settings depends on your Android/Google
+              settings. Recipes remain stored until you delete them in the
+              history (which also removes the associated thumbnail), clear the
+              app data, or uninstall the app. You can remove the API key by
+              clearing it in the settings and saving, or by clearing the app
+              data. We cannot delete requests that were transmitted to
+              DeepInfra; please contact DeepInfra or check your DeepInfra
+              account settings for that.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-6">
+            <h2 id="section-6"><span class="section-number" aria-hidden="true">6</span>Children</h2>
+            <p>
+              The app is intended for people who want to create a Thermomix
+              recipe from ingredients they have, and not specifically for
+              children. No user accounts are created and no data from children
+              is knowingly collected.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-7">
+            <h2 id="section-7"><span class="section-number" aria-hidden="true">7</span>Changes</h2>
+            <p>
+              This policy is updated when the data processing changes. The
+              version published on this page applies.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-8">
+            <h2 id="section-8"><span class="section-number" aria-hidden="true">8</span>Contact</h2>
+            <p>
+              Privacy questions:
+              <a href="mailto:support@crunchy-media.de">support@crunchy-media.de</a>
+            </p>
+          </section>
+        </article>
+      </main>
+
+      <footer class="page-footer">
+        <p>Resteküche · Privacy policy</p>
+        <nav class="footer-links" aria-label="Language">
+          <a href="../" hreflang="de" lang="de">Deutsch</a>
+          <a href="./" hreflang="en" lang="en" aria-current="page">English</a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>
