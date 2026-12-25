@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1b5e3a" />
+    <meta
+      name="description"
+      content="Datenschutzerklärung der Resteküche-App: lokale Speicherung, Datenversand an DeepInfra (USA), Berechtigungen und Kontakt."
+    />
+    <title>Datenschutzerklärung – Resteküche</title>
+    <link rel="canonical" href="https://mario-thome.github.io/data-privacy/restekueche/" />
+    <link rel="alternate" hreflang="de" href="https://mario-thome.github.io/data-privacy/restekueche/" />
+    <link rel="alternate" hreflang="en" href="https://mario-thome.github.io/data-privacy/restekueche/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://mario-thome.github.io/data-privacy/restekueche/" />
+    <link rel="icon" href="assets/restekueche_mark.png" type="image/png" />
+    <link rel="stylesheet" href="assets/policy.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#policy">Zum Inhalt springen</a>
+
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero-top">
+          <div class="brand">
+            <img
+              class="brand-mark"
+              src="assets/restekueche_mark.png"
+              width="48"
+              height="48"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="brand-name">Resteküche</span>
+          </div>
+          <nav class="lang-switch" aria-label="Sprache">
+            <a class="pill-link" href="./" hreflang="de" lang="de" aria-current="page">Deutsch</a>
+            <a class="pill-link" href="en/" hreflang="en" lang="en">English</a>
+          </nav>
+        </div>
+
+        <p class="eyebrow">Datenschutz</p>
+        <h1 id="policy-title">Datenschutzerklärung für die App „Resteküche“</h1>
+        <p class="hero-lead">
+          Resteküche ist eine Android-App, die aus einem Foto von Kühlschrank
+          oder Zutaten mit KI ein Thermomix-Rezept erstellt und durch die
+          Zubereitung führt. Diese Erklärung beschreibt, welche Daten auf Ihrem
+          Gerät gespeichert werden und welche Daten die App verlassen.
+        </p>
+        <p class="hero-meta"><span class="meta-pill">Stand: 24.12.2026</span></p>
+      </header>
+
+      <main id="policy">
+        <article class="policy" aria-labelledby="policy-title">
+          <section class="policy-section" aria-labelledby="section-1">
+            <h2 id="section-1"><span class="section-number" aria-hidden="true">1</span>Lokal gespeicherte Daten</h2>
+            <p>
+              Der DeepInfra-API-Schlüssel wird verschlüsselt im sicheren
+              Speicher des Betriebssystems (<code>flutter_secure_storage</code>)
+              auf Ihrem Gerät abgelegt. Die gewählten Vision- und Textmodelle,
+              der Rezeptverlauf mit Favoriten, erkannten Zutaten und
+              Rezeptdaten sowie das komprimierte Vorschaubild (maximal 1024
+              Pixel Kantenlänge, JPEG) werden ausschließlich lokal gespeichert:
+              Die Rezeptdaten liegen in den App-Einstellungen
+              (<code>SharedPreferences</code>), das Vorschaubild im
+              anwendungsspezifischen Dokumentenordner der App. Es gibt keine
+              Benutzerkonten und keine Serverübertragung durch uns. In einer
+              Web-Variante liegen dieselben Daten im lokalen Speicher des
+              Browsers; das Vorschaubild wird dort als Data-URI gespeichert.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-2">
+            <h2 id="section-2"><span class="section-number" aria-hidden="true">2</span>Datenversand an DeepInfra (USA)</h2>
+            <p>
+              Wenn Sie in der App ein Rezept erstellen, wird das ausgewählte Foto
+              zunächst auf dem Gerät komprimiert (EXIF-Ausrichtung korrigiert,
+              maximal 1024 Pixel Kantenlänge, JPEG-Qualität 80) und
+              anschließend als Base64-kodiertes Bild zusammen mit einem
+              optionalen Zusatzwunsch an das gewählte Vision-Modell der
+              DeepInfra-API (<code>https://api.deepinfra.com/v1/openai</code>)
+              gesendet. Die DeepInfra-Server stehen laut App-Angaben in den USA.
+              Aus der Antwort werden die erkannten Zutaten extrahiert und
+              zusammen mit der Portionszahl und dem optionalen Zusatzwunsch an
+              das gewählte Textmodell bei DeepInfra übermittelt, um daraus das
+              Rezept zu erstellen. Ihr DeepInfra-API-Schlüssel wird dabei als
+              Authentifizierungs-Header an DeepInfra übertragen; auch die
+              Funktion „Schlüssel testen“ sendet eine Anfrage an DeepInfra.
+              Weitere Server oder Drittanbieter werden nicht kontaktiert. Das
+              Foto wird nur gesendet, wenn Sie die Rezept-Erstellung aktiv
+              starten. Die Verarbeitung bei DeepInfra richtet sich nach deren
+              Vertragsbedingungen und Datenschutzhinweisen; wir erhalten keine
+              Kopie Ihrer Fotos oder Rezepte.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-3">
+            <h2 id="section-3"><span class="section-number" aria-hidden="true">3</span>Keine Telemetrie, Werbung oder Analyse</h2>
+            <p>
+              Die App enthält keine Werbe-, Analyse- oder
+              Crash-Reporting-SDKs und überträgt keine Nutzungsdaten an uns oder
+              Dritte. Die einzige Netzwerkverbindung besteht aus den von Ihnen
+              ausgelösten Anfragen an die DeepInfra-API.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-4">
+            <h2 id="section-4"><span class="section-number" aria-hidden="true">4</span>Berechtigungen</h2>
+            <p>
+              Die Android-App fordert die Kamera-Berechtigung an, um ein Foto
+              aufzunehmen. Für die Auswahl aus der Galerie nutzt sie die
+              System-Fotoauswahl; einen allgemeinen Zugriff auf Fotos, Medien
+              oder den Gerätespeicher fordert sie nicht an. Für die
+              Rezept-Erstellung ist eine Internetverbindung erforderlich. Auf
+              Mikrofon, Standort, Kontakte oder Kalender greift die App nicht
+              zu.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-5">
+            <h2 id="section-5"><span class="section-number" aria-hidden="true">5</span>Speicherung, Sicherung und Löschung</h2>
+            <p>
+              Die App nutzt den anwendungsspezifischen Speicherbereich des
+              Geräts und legt selbst keine Cloud-Kopie an. Ob Android
+              Gerätedaten im Rahmen der Systemeinstellungen sichert, hängt von
+              Ihren Android- bzw. Google-Einstellungen ab. Rezepte bleiben so
+              lange gespeichert, bis Sie sie im Verlauf löschen (dabei wird auch
+              das zugehörige Vorschaubild entfernt), die App-Daten löschen oder
+              die App deinstallieren. Den API-Schlüssel entfernen Sie, indem Sie
+              ihn in den Einstellungen leeren und speichern, oder durch Löschen
+              der App-Daten. Anfragen, die an DeepInfra übermittelt wurden,
+              können wir nicht löschen; wenden Sie sich dafür an DeepInfra bzw.
+              prüfen Sie die Einstellungen Ihres DeepInfra-Kontos.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-6">
+            <h2 id="section-6"><span class="section-number" aria-hidden="true">6</span>Kinder und Jugendliche</h2>
+            <p>
+              Die App richtet sich an Personen, die aus vorhandenen Zutaten ein
+              Thermomix-Rezept erstellen möchten, und nicht gezielt an Kinder.
+              Es werden keine Benutzerkonten angelegt und wissentlich keine
+              Daten von Kindern erhoben.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-7">
+            <h2 id="section-7"><span class="section-number" aria-hidden="true">7</span>Änderungen</h2>
+            <p>
+              Diese Datenschutzerklärung wird bei Änderungen der
+              Datenverarbeitung aktualisiert. Es gilt die auf dieser Seite
+              veröffentlichte Fassung.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-8">
+            <h2 id="section-8"><span class="section-number" aria-hidden="true">8</span>Kontakt</h2>
+            <p>
+              Fragen zum Datenschutz:
+              <a href="mailto:support@crunchy-media.de">support@crunchy-media.de</a>
+            </p>
+          </section>
+        </article>
+      </main>
+
+      <footer class="page-footer">
+        <p>Resteküche · Datenschutzerklärung</p>
+        <nav class="footer-links" aria-label="Sprache">
+          <a href="./" hreflang="de" lang="de" aria-current="page">Deutsch</a>
+          <a href="en/" hreflang="en" lang="en">English</a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>
