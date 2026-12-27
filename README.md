@@ -17,6 +17,14 @@ Published pages:
   <https://mario-thome.github.io/data-privacy/kickerzone/manual/en/> (English)
 - Resteküche privacy policy: <https://mario-thome.github.io/data-privacy/restekueche/>
   (German) and <https://mario-thome.github.io/data-privacy/restekueche/en/> (English)
+- Kühlschrankzauber legal pages (German):
+  Impressum <https://mario-thome.github.io/data-privacy/impressum/> and
+  Nutzungsbedingungen/AGB <https://mario-thome.github.io/data-privacy/agb/>
+
+The Kühlschrankzauber Impressum and AGB live in `impressum/` and `agb/` and
+share the stylesheet and mark under `assets/` (`assets/legal.css`,
+`assets/mark.svg`), adapted from `restekueche/assets/policy.css`; they link to
+the Resteküche privacy policy and to each other without changing `restekueche/`.
 
 The KickerZone app opens the page that matches its UI language. Its pages,
 stylesheet and brand mark all live under `kickerzone/`, so policies for other
