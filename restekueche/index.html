@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#1b5e3a" />
     <meta
       name="description"
-      content="Datenschutzerklärung der Resteküche-App: lokale Speicherung, Datenversand an DeepInfra (USA), Berechtigungen und Kontakt."
+      content="Datenschutzerklärung der Kühlschrankzauber-App (ehemals Resteküche): lokale Speicherung, KI-Analyse über DeepInfra (USA), Werbung mit Google AdMob, Berechtigungen, Rechtsgrundlagen und Betroffenenrechte."
     />
-    <title>Datenschutzerklärung – Resteküche</title>
+    <title>Datenschutzerklärung – Kühlschrankzauber</title>
     <link rel="canonical" href="https://mario-thome.github.io/data-privacy/restekueche/" />
     <link rel="alternate" hreflang="de" href="https://mario-thome.github.io/data-privacy/restekueche/" />
     <link rel="alternate" hreflang="en" href="https://mario-thome.github.io/data-privacy/restekueche/en/" />
@@ -31,7 +31,7 @@
               alt=""
               aria-hidden="true"
             />
-            <span class="brand-name">Resteküche</span>
+            <span class="brand-name">Kühlschrankzauber</span>
           </div>
           <nav class="lang-switch" aria-label="Sprache">
             <a class="pill-link" href="./" hreflang="de" lang="de" aria-current="page">Deutsch</a>
@@ -40,112 +40,343 @@
         </div>
 
         <p class="eyebrow">Datenschutz</p>
-        <h1 id="policy-title">Datenschutzerklärung für die App „Resteküche“</h1>
+        <h1 id="policy-title">Datenschutzerklärung für die App „Kühlschrankzauber“</h1>
         <p class="hero-lead">
-          Resteküche ist eine Android-App, die aus einem Foto von Kühlschrank
-          oder Zutaten mit KI ein Thermomix-Rezept erstellt und durch die
-          Zubereitung führt. Diese Erklärung beschreibt, welche Daten auf Ihrem
-          Gerät gespeichert werden und welche Daten die App verlassen.
+          Kühlschrankzauber (ehemals Resteküche) ist eine Android-App, die aus
+          einem Foto von Kühlschrank oder Zutaten mit KI ein Rezept erstellt
+          und durch die Zubereitung führt. Diese Erklärung beschreibt, welche
+          Daten auf Ihrem Gerät gespeichert werden, welche Daten die App
+          verlässt und welche Rechte Sie haben.
         </p>
-        <p class="hero-meta"><span class="meta-pill">Stand: 24.12.2026</span></p>
+        <p class="hero-meta"><span class="meta-pill">Stand: 27.12.2026</span></p>
       </header>
 
       <main id="policy">
         <article class="policy" aria-labelledby="policy-title">
           <section class="policy-section" aria-labelledby="section-1">
-            <h2 id="section-1"><span class="section-number" aria-hidden="true">1</span>Lokal gespeicherte Daten</h2>
+            <h2 id="section-1"><span class="section-number" aria-hidden="true">1</span>Verantwortlicher</h2>
+            <p>Verantwortlicher im Sinne der DSGVO ist:</p>
+            <address>
+              Mario Thome<br />
+              <strong>[Anschrift wird vom Betreiber ergänzt]</strong><br />
+              E-Mail: <a href="mailto:support@familiethome.de">support@familiethome.de</a>
+            </address>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-2">
+            <h2 id="section-2"><span class="section-number" aria-hidden="true">2</span>Lokal gespeicherte Daten</h2>
             <p>
               Der DeepInfra-API-Schlüssel wird verschlüsselt im sicheren
               Speicher des Betriebssystems (<code>flutter_secure_storage</code>)
               auf Ihrem Gerät abgelegt. Die gewählten Vision- und Textmodelle,
-              der Rezeptverlauf mit Favoriten, erkannten Zutaten und
-              Rezeptdaten sowie das komprimierte Vorschaubild (maximal 1024
-              Pixel Kantenlänge, JPEG) werden ausschließlich lokal gespeichert:
-              Die Rezeptdaten liegen in den App-Einstellungen
-              (<code>SharedPreferences</code>), das Vorschaubild im
-              anwendungsspezifischen Dokumentenordner der App. Es gibt keine
-              Benutzerkonten und keine Serverübertragung durch uns. In einer
-              Web-Variante liegen dieselben Daten im lokalen Speicher des
-              Browsers; das Vorschaubild wird dort als Data-URI gespeichert.
+              der Rezeptverlauf mit Rezeptdaten, Favoriten, erkannten Zutaten
+              und dem optionalen Zusatzwunsch, der Vorrat mit Ablaufdaten, die
+              Einstellung der Sprachausgabe (TTS) sowie Ihre Werbe-Einwilligung
+              werden ausschließlich lokal in den App-Einstellungen
+              (<code>SharedPreferences</code>) gespeichert. Bis zu 5
+              Originalfotos werden in voller Auflösung im
+              anwendungsspezifischen Dokumentenordner der App abgelegt; diese
+              Originale bleiben unverändert.
+            </p>
+            <p>
+              Es gibt keine Benutzerkonten und keinen eigenen Server des
+              Betreibers; wir erhalten keine Kopie Ihrer lokal gespeicherten
+              Daten. Die lokale Speicherung erfolgt, um die von Ihnen genutzte
+              App-Funktion bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO).
             </p>
           </section>
 
-          <section class="policy-section" aria-labelledby="section-2">
-            <h2 id="section-2"><span class="section-number" aria-hidden="true">2</span>Datenversand an DeepInfra (USA)</h2>
+          <section class="policy-section" aria-labelledby="section-3">
+            <h2 id="section-3"><span class="section-number" aria-hidden="true">3</span>Foto- und Rezeptanalyse mit KI (DeepInfra, USA)</h2>
             <p>
-              Wenn Sie in der App ein Rezept erstellen, wird das ausgewählte Foto
-              zunächst auf dem Gerät komprimiert (EXIF-Ausrichtung korrigiert,
-              maximal 1024 Pixel Kantenlänge, JPEG-Qualität 80) und
-              anschließend als Base64-kodiertes Bild zusammen mit einem
-              optionalen Zusatzwunsch an das gewählte Vision-Modell der
+              Wenn Sie in der App ein Rezept erstellen, wird aus dem
+              ausgewählten Foto zunächst auf dem Gerät eine Upload-Kopie
+              erstellt: Sie wird auf maximal 1600 Pixel Kantenlänge verkleinert,
+              als JPEG neu kodiert und von EXIF-/GPS-Metadaten befreit. Die
+              lokal gespeicherten Originalfotos bleiben dabei unverändert.
+              Diese Upload-Kopie wird als Base64-kodiertes Bild zusammen mit
+              einem optionalen Zusatzwunsch an das gewählte Vision-Modell der
               DeepInfra-API (<code>https://api.deepinfra.com/v1/openai</code>)
-              gesendet. Die DeepInfra-Server stehen laut App-Angaben in den USA.
+              gesendet. Die Server von DeepInfra stehen in den USA.
+            </p>
+            <p>
               Aus der Antwort werden die erkannten Zutaten extrahiert und
               zusammen mit der Portionszahl und dem optionalen Zusatzwunsch an
               das gewählte Textmodell bei DeepInfra übermittelt, um daraus das
               Rezept zu erstellen. Ihr DeepInfra-API-Schlüssel wird dabei als
               Authentifizierungs-Header an DeepInfra übertragen; auch die
-              Funktion „Schlüssel testen“ sendet eine Anfrage an DeepInfra.
-              Weitere Server oder Drittanbieter werden nicht kontaktiert. Das
+              Funktion „Schlüssel testen“ sendet eine Anfrage an DeepInfra. Das
               Foto wird nur gesendet, wenn Sie die Rezept-Erstellung aktiv
-              starten. Die Verarbeitung bei DeepInfra richtet sich nach deren
-              Vertragsbedingungen und Datenschutzhinweisen; wir erhalten keine
+              starten. Abgesehen von Google AdMob (Abschnitt 4) werden keine
+              weiteren Server oder Drittanbieter kontaktiert; wir erhalten keine
               Kopie Ihrer Fotos oder Rezepte.
             </p>
-          </section>
-
-          <section class="policy-section" aria-labelledby="section-3">
-            <h2 id="section-3"><span class="section-number" aria-hidden="true">3</span>Keine Telemetrie, Werbung oder Analyse</h2>
             <p>
-              Die App enthält keine Werbe-, Analyse- oder
-              Crash-Reporting-SDKs und überträgt keine Nutzungsdaten an uns oder
-              Dritte. Die einzige Netzwerkverbindung besteht aus den von Ihnen
-              ausgelösten Anfragen an die DeepInfra-API.
+              Zweck ist die Bereitstellung der von Ihnen angeforderten
+              Rezept- und Bildanalysefunktion. Rechtsgrundlage ist Art. 6 Abs. 1
+              lit. b DSGVO; soweit eine Verarbeitung auf Ihre Einwilligung
+              gestützt wird, Art. 6 Abs. 1 lit. a DSGVO.
+            </p>
+            <p>
+              Fotos können Personen oder Dokumente enthalten. Bitte
+              fotografieren Sie keine Personen oder Dokumente. Die App ist
+              nicht darauf ausgelegt, besondere Kategorien personenbezogener
+              Daten im Sinne von Art. 9 DSGVO zu verarbeiten; eine solche
+              Verarbeitung ist nicht beabsichtigt.
+            </p>
+            <p>
+              Empfänger der Übermittlung ist DeepInfra, Inc. (USA) für die
+              KI-Inferenz, gegebenenfalls einschließlich von DeepInfra
+              eingesetzter Unterauftragsverarbeiter. Nach Angaben von DeepInfra
+              werden übermittelte Daten nur zur Bearbeitung der jeweiligen
+              Anfrage verarbeitet und nicht gespeichert (Zero Data Retention)
+              sowie nicht zum Training von Modellen verwendet, soweit dies in
+              den DeepInfra-Bedingungen bzw. im DeepInfra Trust Center angegeben
+              ist; es handelt sich dabei um Angaben des Anbieters DeepInfra.
+              Anfragen, die an DeepInfra übermittelt wurden, können wir nicht
+              löschen; wenden Sie sich dafür an DeepInfra bzw. prüfen Sie die
+              Einstellungen Ihres DeepInfra-Kontos.
             </p>
           </section>
 
           <section class="policy-section" aria-labelledby="section-4">
-            <h2 id="section-4"><span class="section-number" aria-hidden="true">4</span>Berechtigungen</h2>
+            <h2 id="section-4"><span class="section-number" aria-hidden="true">4</span>Werbung (Google AdMob)</h2>
             <p>
-              Die Android-App fordert die Kamera-Berechtigung an, um ein Foto
-              aufzunehmen. Für die Auswahl aus der Galerie nutzt sie die
-              System-Fotoauswahl; einen allgemeinen Zugriff auf Fotos, Medien
-              oder den Gerätespeicher fordert sie nicht an. Für die
-              Rezept-Erstellung ist eine Internetverbindung erforderlich. Auf
-              Mikrofon, Standort, Kontakte oder Kalender greift die App nicht
-              zu.
+              Die App ist kostenlos und finanziert sich durch Werbung. Dafür
+              verwendet sie Google AdMob, einen Werbedienst der Google Ireland
+              Limited (Gordon House, Barrow Street, Dublin 4, Irland) bzw. der
+              Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043,
+              USA).
+            </p>
+            <p>
+              Vor der Auslieferung von Anzeigen fragen wir Ihre Einwilligung
+              über die Google User Messaging Platform (UMP) mit TCF-konformen
+              Zwecken und Anbietern ab. Personalisierte Werbung zeigen wir nur
+              mit Ihrer Einwilligung. Auch nicht personalisierte Werbung und der
+              Zugriff auf Geräteinformationen (insbesondere die Werbe-ID) setzen
+              Ihre Einwilligung nach § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a
+              DSGVO voraus; auf ein berechtigtes Interesse nach Art. 6 Abs. 1
+              lit. f DSGVO stützen wir Werbung und Gerätezugriff nicht. Wenn Sie
+              die Einwilligung ablehnen, werden keine Anzeigen ausgeliefert und
+              die App bleibt nutzbar.
+            </p>
+            <p>
+              Im Zusammenhang mit der Anzeige von Werbung verarbeitet Google
+              AdMob folgende Daten: die Werbe-ID (Android Advertising ID),
+              Geräte- und App-Informationen (z. B. Geräte- und
+              Betriebssystemmodell, App-Version, Sprache), Ihre IP-Adresse,
+              ungefährer Standort (abgeleitet aus der IP-Adresse; auf GPS oder
+              Standortberechtigungen greift die App nicht zu) sowie Nutzungs-
+              und Interaktionsdaten (z. B. welche Anzeigen angezeigt oder
+              angeklickt werden). Diese Daten werden verwendet, um Anzeigen
+              bereitzustellen (personalisiert oder nicht personalisiert, je
+              nach Ihrer Einwilligung), die Anzeigenleistung zu messen und
+              Betrug zu verhindern. Rechtsgrundlage ist Ihre Einwilligung nach
+              Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG.
+            </p>
+            <p>
+              Ihre Einwilligung können Sie jederzeit mit Wirkung für die Zukunft
+              widerrufen oder Ihre Auswahl ändern, indem Sie in den
+              App-Einstellungen die Datenschutz- bzw. Werbe-Einstellungen und
+              dort die Datenschutzoptionen öffnen. Weitere Informationen zur
+              Datenverarbeitung durch Google finden Sie in der
+              Datenschutzerklärung von Google:
+              <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.
+              Google verarbeitet Daten auch nach seinen eigenen Bedingungen und
+              Speicherfristen; Einzelheiten finden Sie in der verlinkten
+              Datenschutzerklärung.
             </p>
           </section>
 
           <section class="policy-section" aria-labelledby="section-5">
-            <h2 id="section-5"><span class="section-number" aria-hidden="true">5</span>Speicherung, Sicherung und Löschung</h2>
+            <h2 id="section-5"><span class="section-number" aria-hidden="true">5</span>Empfänger und Drittlandübermittlung</h2>
             <p>
-              Die App nutzt den anwendungsspezifischen Speicherbereich des
-              Geräts und legt selbst keine Cloud-Kopie an. Ob Android
-              Gerätedaten im Rahmen der Systemeinstellungen sichert, hängt von
-              Ihren Android- bzw. Google-Einstellungen ab. Rezepte bleiben so
-              lange gespeichert, bis Sie sie im Verlauf löschen (dabei wird auch
-              das zugehörige Vorschaubild entfernt), die App-Daten löschen oder
-              die App deinstallieren. Den API-Schlüssel entfernen Sie, indem Sie
-              ihn in den Einstellungen leeren und speichern, oder durch Löschen
-              der App-Daten. Anfragen, die an DeepInfra übermittelt wurden,
-              können wir nicht löschen; wenden Sie sich dafür an DeepInfra bzw.
-              prüfen Sie die Einstellungen Ihres DeepInfra-Kontos.
+              Empfänger personenbezogener Daten sind:
+            </p>
+            <ul>
+              <li>
+                <strong>DeepInfra, Inc. (USA)</strong> für die KI-Inferenz
+                (Rezept- und Bildanalyse), je nach Vertragsgestaltung als
+                Auftragsverarbeiter bzw. eigenständiger Verantwortlicher nach
+                Maßgabe der DeepInfra-Bedingungen, gegebenenfalls einschließlich
+                von DeepInfra eingesetzter Unterauftragsverarbeiter.
+              </li>
+              <li>
+                <strong>Google Ireland Limited (Irland) bzw. Google LLC (USA)</strong>
+                für Google AdMob, gegebenenfalls einschließlich verbundener
+                Unternehmen und Unterauftragsverarbeiter; Google handelt dabei
+                teils als Auftragsverarbeiter, teils als eigenständiger
+                Verantwortlicher.
+              </li>
+            </ul>
+            <p>
+              Für die Übermittlung an DeepInfra in die USA besteht kein
+              Angemessenheitsbeschluss der EU-Kommission und keine Zertifizierung
+              nach dem EU-US Data Privacy Framework. Die Übermittlung erfolgt
+              auf Grundlage der Standardvertragsklauseln der EU-Kommission und
+              der Datenschutzvereinbarung (DPA) von DeepInfra, wie sie in den
+              DeepInfra Terms bzw. im DeepInfra Trust Center angegeben sind.
+            </p>
+            <p>
+              Bei Übermittlungen an Google in die USA stützt sich Google auf die
+              Standardvertragsklauseln der EU-Kommission bzw. auf eine
+              Zertifizierung nach dem EU-US Data Privacy Framework; Einzelheiten
+              finden Sie in der Datenschutzerklärung von Google.
             </p>
           </section>
 
           <section class="policy-section" aria-labelledby="section-6">
-            <h2 id="section-6"><span class="section-number" aria-hidden="true">6</span>Kinder und Jugendliche</h2>
+            <h2 id="section-6"><span class="section-number" aria-hidden="true">6</span>Speicherdauer, Sicherung und Löschung</h2>
             <p>
-              Die App richtet sich an Personen, die aus vorhandenen Zutaten ein
-              Thermomix-Rezept erstellen möchten, und nicht gezielt an Kinder.
-              Es werden keine Benutzerkonten angelegt und wissentlich keine
-              Daten von Kindern erhoben.
+              Lokal gespeicherte Daten (u. a. API-Schlüssel, Rezepte, Favoriten,
+              erkannte Zutaten, Zusatzwunsch, Vorrat mit Ablaufdaten,
+              TTS-Einstellung, Werbe-Einwilligung und Originalfotos) bleiben
+              bis zu Ihrer Löschung gespeichert. Sie können einzelne Rezepte im
+              Verlauf löschen (dabei werden auch die zugehörigen Originalfotos
+              entfernt), die App-Daten in den Android-Einstellungen löschen oder
+              die App deinstallieren. Den API-Schlüssel entfernen Sie, indem Sie
+              ihn in den Einstellungen leeren und speichern, oder durch Löschen
+              der App-Daten.
+            </p>
+            <p>
+              Die App legt selbst keine Cloud-Kopie an. Ob Android Gerätedaten
+              im Rahmen der Systemeinstellungen sichert (Android-Backup), hängt
+              von Ihren Android- bzw. Google-Einstellungen ab; dabei können auch
+              lokal gespeicherte App-Daten erfasst werden. Sie können Backups in
+              den Android-Einstellungen steuern oder deaktivieren.
+            </p>
+            <p>
+              Bei DeepInfra werden Anfragen nach Angaben des Anbieters nur zur
+              Anfragebearbeitung verarbeitet und nicht gespeichert (Zero Data
+              Retention); die Löschung von Daten, die Ihrem DeepInfra-Konto
+              zugeordnet sind, erfolgt über Ihr DeepInfra-Konto. Bei Google
+              AdMob richtet sich die Speicherdauer nach den Bedingungen von
+              Google; Einzelheiten finden Sie in der Datenschutzerklärung von
+              Google.
             </p>
           </section>
 
           <section class="policy-section" aria-labelledby="section-7">
-            <h2 id="section-7"><span class="section-number" aria-hidden="true">7</span>Änderungen</h2>
+            <h2 id="section-7"><span class="section-number" aria-hidden="true">7</span>Berechtigungen und Gerätefunktionen</h2>
+            <p>
+              Die Android-App nutzt folgende Berechtigungen und
+              Gerätefunktionen:
+            </p>
+            <ul>
+              <li><strong>Kamera:</strong> um ein Foto aufzunehmen.</li>
+              <li>
+                <strong>Internet:</strong> für die Rezept-Erstellung über die
+                DeepInfra-API und für die Anzeige von Werbung.
+              </li>
+              <li>
+                <strong>Netzwerkstatus:</strong> um die Verbindung zu prüfen.
+              </li>
+              <li>
+                <strong>Werbe-ID:</strong> für Google AdMob, nur mit Ihrer
+                Einwilligung.
+              </li>
+              <li>
+                <strong>Vibration:</strong> für Rückmeldungen in der App, z. B.
+                bei Timern.
+              </li>
+            </ul>
+            <p>
+              Für die Auswahl aus der Galerie nutzt die App die
+              System-Fotoauswahl; einen allgemeinen Zugriff auf Fotos, Medien
+              oder den Gerätespeicher fordert sie nicht an. Auf Standort,
+              Mikrofon, Kontakte oder Kalender greift die App nicht zu.
+            </p>
+            <p>
+              Die Sprachausgabe (TTS) nutzt die System-TTS-Engine des Geräts.
+              Je nach installierter Engine kann diese eine Netzwerkverbindung
+              nutzen; wir betreiben keine eigene TTS-Verarbeitung. Über Google
+              AdMob hinaus enthält die App keine Analyse- oder
+              Crash-Reporting-SDKs. Neben den von Ihnen ausgelösten Anfragen an
+              die DeepInfra-API (Abschnitt 3) und der Werbung über Google AdMob
+              (Abschnitt 4) kontaktiert die App keine weiteren Server oder
+              Drittanbieter.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-8">
+            <h2 id="section-8"><span class="section-number" aria-hidden="true">8</span>Rechtsgrundlagen im Überblick</h2>
+            <ul>
+              <li>
+                <strong>Rezept- und Bildanalyse über DeepInfra:</strong> Art. 6
+                Abs. 1 lit. b DSGVO (von Ihnen angeforderte Funktion) bzw.
+                soweit erforderlich Art. 6 Abs. 1 lit. a DSGVO.
+              </li>
+              <li>
+                <strong>Werbung und Gerätezugriff (Google AdMob, Werbe-ID):</strong>
+                Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG; keine
+                Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO.
+              </li>
+              <li>
+                <strong>Lokale Speicherung der App-Daten:</strong> Art. 6 Abs. 1
+                lit. b DSGVO zur Bereitstellung der App-Funktion.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-9">
+            <h2 id="section-9"><span class="section-number" aria-hidden="true">9</span>Ihre Rechte als betroffene Person</h2>
+            <p>
+              Sie haben nach der DSGVO das Recht auf Auskunft (Art. 15),
+              Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der
+              Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und
+              Widerspruch gegen die Verarbeitung (Art. 21). Eine erteilte
+              Einwilligung können Sie jederzeit mit Wirkung für die Zukunft
+              widerrufen (Art. 7 Abs. 3 DSGVO).
+            </p>
+            <p>
+              Außerdem haben Sie das Recht, sich bei einer Aufsichtsbehörde zu
+              beschweren (Art. 77 DSGVO), insbesondere bei der zuständigen
+              Aufsichtsbehörde an Ihrem Wohnsitz, Ihrem Arbeitsplatz oder dem
+              Ort des mutmaßlichen Verstoßes.
+            </p>
+            <p>
+              Eine ausschließlich auf einer automatisierten Entscheidungsfindung
+              einschließlich Profiling beruhende Entscheidung mit rechtlicher
+              Wirkung Ihnen gegenüber oder in ähnlicher Weise erheblich
+              beeinflussender Wirkung im Sinne von Art. 22 DSGVO findet nicht
+              statt. Die KI-gestützte Rezept-Erstellung ist keine solche
+              rechtlich erhebliche automatisierte Entscheidung.
+            </p>
+            <p>
+              Zur Ausübung Ihrer Rechte kontaktieren Sie uns bitte unter
+              <a href="mailto:support@familiethome.de">support@familiethome.de</a>.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-10">
+            <h2 id="section-10"><span class="section-number" aria-hidden="true">10</span>Minderjährige</h2>
+            <p>
+              Die App richtet sich an Personen, die aus vorhandenen Zutaten ein
+              Rezept erstellen möchten, und nicht gezielt an Kinder. Es werden
+              keine Benutzerkonten angelegt und wissentlich keine Daten von
+              Kindern erhoben. In Deutschland liegt das Einwilligungsalter für
+              Dienste der Informationsgesellschaft bei 16 Jahren; jüngere
+              Personen sollten die App nur mit Zustimmung ihrer
+              Erziehungsberechtigten nutzen. Falls uns bekannt wird, dass Daten
+              von Kindern wissentlich erhoben wurden, löschen wir diese; wenden
+              Sie sich in diesem Fall an
+              <a href="mailto:support@familiethome.de">support@familiethome.de</a>.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-11">
+            <h2 id="section-11"><span class="section-number" aria-hidden="true">11</span>Pflicht zur Bereitstellung</h2>
+            <p>
+              Die Angabe eines Fotos und eines DeepInfra-API-Schlüssels ist
+              freiwillig. Ohne Foto und API-Schlüssel steht die Rezeptfunktion
+              nicht zur Verfügung. Die Einwilligung in Werbung ist ebenfalls
+              freiwillig; ohne Einwilligung werden keine Anzeigen ausgeliefert
+              und die App bleibt nutzbar.
+            </p>
+          </section>
+
+          <section class="policy-section" aria-labelledby="section-12">
+            <h2 id="section-12"><span class="section-number" aria-hidden="true">12</span>Änderungen</h2>
             <p>
               Diese Datenschutzerklärung wird bei Änderungen der
               Datenverarbeitung aktualisiert. Es gilt die auf dieser Seite
@@ -153,8 +384,8 @@
             </p>
           </section>
 
-          <section class="policy-section" aria-labelledby="section-8">
-            <h2 id="section-8"><span class="section-number" aria-hidden="true">8</span>Kontakt</h2>
+          <section class="policy-section" aria-labelledby="section-13">
+            <h2 id="section-13"><span class="section-number" aria-hidden="true">13</span>Kontakt</h2>
             <p>
               Fragen zum Datenschutz:
               <a href="mailto:support@familiethome.de">support@familiethome.de</a>
@@ -164,7 +395,7 @@
       </main>
 
       <footer class="page-footer">
-        <p>Resteküche · Datenschutzerklärung</p>
+        <p>Kühlschrankzauber (ehemals Resteküche) · Datenschutzerklärung</p>
         <nav class="footer-links" aria-label="Sprache">
           <a href="./" hreflang="de" lang="de" aria-current="page">Deutsch</a>
           <a href="en/" hreflang="en" lang="en">English</a>
